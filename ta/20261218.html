@@ -90,6 +90,16 @@ button.cp{background:var(--amber);border:0;color:var(--amberd);border-radius:999
 .filters .f.on{background:var(--amber);color:var(--amberd);border-color:var(--amber);font-weight:800}
 .arow{display:flex;gap:12px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line);font-size:.9rem;flex-wrap:wrap}
 .arow:hover b{color:var(--amber)}.arow b{color:var(--ink)}
+.fp .fv{font-size:1.9rem;font-weight:800;color:var(--dn);line-height:1.25;margin-top:4px}
+.fp .fc{color:var(--dn);font-weight:700;margin:2px 0 12px}
+.fp .pr{display:flex;justify-content:space-between;color:var(--ink);font-weight:700}.fp .pr b{font-size:1.15rem}
+.fp .bar{height:8px;border-radius:99px;background:rgba(255,255,255,.1);margin:6px 0 4px;overflow:hidden}
+.fp .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#2f8f5e,var(--dn))}
+.fp .bl{display:flex;justify-content:space-between;color:var(--sub);font-size:.8rem}
+.fp .sigrow{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin:12px 0 10px;padding-top:10px;color:var(--ink)}
+.sig{font-size:.78rem;font-weight:800;padding:2px 10px;border-radius:999px;vertical-align:1px}
+.sig.dn{color:var(--dn);background:rgba(60,207,142,.15)}.sig.up{color:var(--up);background:rgba(255,107,97,.15)}.sig.fl{color:var(--body);background:rgba(255,255,255,.08)}
+svg .lsh{stroke:var(--dn);stroke-width:2.2}
 footer{color:var(--sub);font-size:.8rem;margin-top:24px;text-align:center}
 .toast{position:fixed;bottom:96px;left:50%;transform:translateX(-50%);background:var(--amber);color:var(--amberd);padding:8px 18px;border-radius:999px;display:none;font-weight:800;z-index:30}
 @media(max-width:860px){.gts{grid-template-columns:1fr 1fr}.gt.wide{grid-column:1/-1}.mts{grid-template-columns:repeat(2,1fr)}
@@ -99,12 +109,12 @@ nav.tabs button{min-width:64px;padding:7px 8px;font-size:.74rem}}
 
 <div class="hero">
  <h1>20261218 盤後技術看板</h1>
- <div class="hm"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> 上市／上櫃行情 2026-12-18・三大法人 2026-12-18・加權 38,437.38（+0.44%）・產出 2026-12-20 21:42</div>
+ <div class="hm"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> 上市／上櫃行情 2026-12-18・三大法人 2026-12-18・加權 38,437.38（+0.44%）・產出 2026-12-20 22:22</div>
  <div class="hr"><span class="avg dn"><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m22 17-8.5-8.5-5 5L2 7"/><path d="M16 17h6v-6"/></svg> 清單平均 -1.86%</span></div>
  <div class="gts">
   <a class="gt" href="#t-watch" data-go="t-watch"><div class="gl">觀察清單</div><div class="gv">18 檔</div><div class="gs"><span class="up">漲 9</span>・<span class="dn">跌 9</span></div></a>
   <a class="gt" href="#t-alert" data-go="t-alert"><div class="gl"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg> 警示</div><div class="gv">21 則</div><div class="gs">14 檔觸發</div></a>
-  <a class="gt wide" href="#t-mkt" data-go="t-mkt"><div class="gl">外資台指期未平倉（2026-12-17）</div><div class="gv">淨空 101,935 口</div><div class="gs">期交所・較前日 -2,364 口・點看 ›</div></a>
+  <a class="gt wide" href="#t-mkt" data-go="t-mkt"><div class="gl">外資台指期淨空單（2026-12-17） <span class="sig dn">偏空</span></div><div class="gv">101,935 口</div><div class="gs">淨空單增加 2,364 口・近 60 日百分位 80%・點看 ›</div></a>
  </div>
  <a class="banner" href="#t-alert" data-go="t-alert">
   <span class="bi"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></span>
@@ -118,7 +128,7 @@ nav.tabs button{min-width:64px;padding:7px 8px;font-size:.74rem}}
  <div class="sc"><div class="sh"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg> 盤後行情 <span class="ok">已更新</span></div>
   <p>2026-12-18：加權 38,437.38（+170.15，+0.44%）；上市漲 600／跌 411 家；觀察清單 18 檔已重算指標。</p></div>
  <div class="sc"><div class="sh"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg> 三大法人 <span class="ok">已更新</span></div>
-  <p>2026-12-18：上市外資 +207.71 億、投信 -10.82 億、合計 +214.70 億；外資台指期淨空 101,935 口（2026-12-17）。</p></div>
+  <p>2026-12-18：上市外資 +207.71 億、投信 -10.82 億、合計 +214.70 億；外資台指期淨空單 101,935 口，淨空單增加 2,364 口，部位訊號偏空（2026-12-17）。</p></div>
  <div class="sc"><div class="sh"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg> 前一晚國際 <span class="ok">已更新</span></div>
   <p>2026-12-19：費城半導體 +0.14%、台積電 ADR -0.56%、台指期（含夜盤） +2.17%。</p></div>
 </div>
@@ -126,8 +136,8 @@ nav.tabs button{min-width:64px;padding:7px 8px;font-size:.74rem}}
 <div class="it4">
  <div class="it"><span class="ib"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span><span class="il">資料集</span><div class="iv">2,333 檔</div><div class="is">上市＋上櫃含 ETF・每檔約 284 日</div></div>
  <div class="it"><span class="ib"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg></span><span class="il">清單警示</span><div class="iv">7 檔觸發</div><div class="is">3081 跌破月線；2408 跌破月線</div></div>
- <div class="it"><span class="ib"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></span><span class="il">更新時間</span><div class="iv">12-20 21:42</div><div class="is">盤後下載完成後自動產出</div></div>
- <div class="it"><span class="ib"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></span><span class="il">外資期貨</span><div class="iv">淨空 101,935</div><div class="is">台指期未平倉（口）・TAIFEX</div></div>
+ <div class="it"><span class="ib"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></span><span class="il">更新時間</span><div class="iv">12-20 22:22</div><div class="is">盤後下載完成後自動產出</div></div>
+ <div class="it"><span class="ib"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></span><span class="il">外資期貨</span><div class="iv">101,935 口</div><div class="is">淨空單・偏空・百分位 80%</div></div>
 </div>
 <div id="tabs-top"></div>
 <section id="t-watch" class="tab">
@@ -608,7 +618,17 @@ nav.tabs button{min-width:64px;padding:7px 8px;font-size:.74rem}}
   <tr><th>上市</th><td>4,219.6 億（<span class="dn">-25.6 億</span>）</td></tr>
   <tr><th>上櫃</th><td>1,292.6 億（<span class="up">+0.7 億</span>）</td></tr></table></div>
  <div class="panel"><div class="pt">上市三大法人</div><table class="ind"><tr><th>外資</th><td class='up'>+207.71 億</td></tr><tr><th>投信</th><td class='dn'>-10.82 億</td></tr><tr><th>自營商（自行）</th><td class='up'>+29.38 億</td></tr><tr><th>自營商（避險）</th><td class='dn'>-11.57 億</td></tr><tr><th>合計</th><td class='up'>+214.70 億</td></tr></table></div>
- <div class="panel"><div class="pt">外資台指期未平倉</div><div class="big">淨空 101,935 口</div><div class="muted">2026-12-17｜較前日 -2,364 口｜淨空位於近 60 日第 80 百分位</div><div class="pane"><svg viewBox="0 0 460 200" class="ch" role="img"><line x1="10" x2="384" y1="176.0" y2="176.0" class="grid"/><text x="390" y="180.0" class="ax">-112,124</text><line x1="10" x2="384" y1="120.7" y2="120.7" class="grid"/><text x="390" y="124.7" class="ax">-102,542</text><line x1="10" x2="384" y1="65.3" y2="65.3" class="grid"/><text x="390" y="69.3" class="ax">-92,959</text><line x1="10" x2="384" y1="10.0" y2="10.0" class="grid"/><text x="390" y="14.0" class="ax">-83,377</text><polyline points="10.0,25.6 19.6,32.6 29.2,25.4 38.8,18.9 48.4,45.5 57.9,61.2 67.5,44.7 77.1,58.7 86.7,69.3 96.3,80.9 105.9,105.6 115.5,116.2 125.1,126.0 134.7,130.7 144.3,103.5 153.8,111.0 163.4,87.4 173.0,93.8 182.6,102.7 192.2,101.5 201.8,93.6 211.4,125.8 221.0,124.4 230.6,139.0 240.2,142.2 249.7,149.3 259.3,163.6 268.9,167.1 278.5,152.6 288.1,144.6 297.7,126.7 307.3,88.5 316.9,89.2 326.5,91.3 336.1,106.0 345.6,86.7 355.2,59.4 364.8,68.0 374.4,103.5 384.0,117.2" class="lw"/><text x="10.0" y="195" class="ax" text-anchor="middle">10-21</text><text x="105.9" y="195" class="ax" text-anchor="middle">11-06</text><text x="201.8" y="195" class="ax" text-anchor="middle">11-20</text><text x="297.7" y="195" class="ax" text-anchor="middle">12-04</text><text x="384.0" y="195" class="ax" text-anchor="middle">12-17</text></svg><div class="legend"><span class="lg lw">外資淨部位（口）</span></div></div></div>
+ <div class="panel"><div class="pt">外資台指期</div><div class="fp">
+ <div class="muted">外資台指期淨空單（2026-12-17，期交所）</div>
+ <div class="fv">淨空單 101,935 口</div>
+ <div class="fc">↗ 淨空單增加 2,364 口</div>
+ <div class="pr"><span>近 60 日淨空單百分位</span><b>80%</b></div>
+ <div class="bar"><i style="width:80%"></i></div>
+ <div class="bl"><span>相對偏多</span><span>中性</span><span>相對偏空</span></div>
+ <div class="sigrow"><b>市場部位訊號</b><span class="sig dn">偏空</span></div>
+ <div class="pane"><svg viewBox="0 0 460 210" class="ch" role="img"><line x1="10" x2="384" y1="186.0" y2="186.0" class="grid"/><text x="390" y="190.0" class="ax">83,377</text><line x1="10" x2="384" y1="127.3" y2="127.3" class="grid"/><text x="390" y="131.3" class="ax">92,959</text><line x1="10" x2="384" y1="68.7" y2="68.7" class="grid"/><text x="390" y="72.7" class="ax">102,542</text><line x1="10" x2="384" y1="10.0" y2="10.0" class="grid"/><text x="390" y="14.0" class="ax">112,124</text><polyline points="10.0,169.5 19.6,162.0 29.2,169.7 38.8,176.6 48.4,148.4 57.9,131.7 67.5,149.3 77.1,134.4 86.7,123.1 96.3,110.9 105.9,84.7 115.5,73.4 125.1,63.0 134.7,58.1 144.3,86.8 153.8,78.9 163.4,103.9 173.0,97.1 182.6,87.7 192.2,89.0 201.8,97.3 211.4,63.2 221.0,64.7 230.6,49.3 240.2,45.8 249.7,38.3 259.3,23.1 268.9,19.4 278.5,34.8 288.1,43.3 297.7,62.3 307.3,102.7 316.9,102.1 326.5,99.8 336.1,84.2 345.6,104.7 355.2,133.6 364.8,124.5 374.4,86.9 384.0,72.4" class="lsh"/><text x="10.0" y="205" class="ax" text-anchor="middle">10-21</text><text x="105.9" y="205" class="ax" text-anchor="middle">11-06</text><text x="201.8" y="205" class="ax" text-anchor="middle">11-20</text><text x="297.7" y="205" class="ax" text-anchor="middle">12-04</text><text x="384.0" y="205" class="ax" text-anchor="middle">12-17</text></svg><div class="legend"><span class="lg lsh">外資淨空單（口）</span></div></div>
+ <div class="muted">曲線上升代表淨空單增加，下降代表淨空單減少。</div>
+</div></div>
 </div>
 <div class="panel"><div class="pt">前一晚國際行情</div><div class="tw"><table class="ind g"><tr><th>道瓊</th><td>49,574.63</td><td class='up'>+1.23%</td><td class='muted'>2026-12-19</td></tr><tr><th>那斯達克</th><td>24,888.18</td><td class='up'>+1.92%</td><td class='muted'>2026-12-19</td></tr><tr><th>標普 500</th><td>7,301.33</td><td class='up'>+1.46%</td><td class='muted'>2026-12-19</td></tr><tr><th>費城半導體</th><td>10,194.41</td><td class='up'>+0.14%</td><td class='muted'>2026-12-19</td></tr><tr><th>台積電 ADR</th><td>355.06</td><td class='dn'>-0.56%</td><td class='muted'>2026-12-19</td></tr><tr><th>輝達</th><td>141.22</td><td class='up'>+2.50%</td><td class='muted'>2026-12-19</td></tr><tr><th>台指期（含夜盤）</th><td>39,571.00</td><td class='up'>+2.17%</td><td class='muted'>2026-12-19</td></tr><tr><th>VIX</th><td>17.39</td><td class='dn'>-14.67%</td><td class='muted'>2026-12-19</td></tr><tr><th>美元兌台幣</th><td>33.07</td><td class='dn'>-0.10%</td><td class='muted'>2026-12-19</td></tr><tr><th>美 10 年債殖利率</th><td>4.98</td><td class='up'>+0.16%</td><td class='muted'>2026-12-19</td></tr></table></div></div>
 </section>
@@ -625,6 +645,7 @@ nav.tabs button{min-width:64px;padding:7px 8px;font-size:.74rem}}
 <li>均線排列：MA5 &gt; MA20 &gt; MA60 且收盤在月線上＝多頭排列；反之＝空頭排列；其餘＝糾結。季線方向比較 5 個交易日前。</li>
 <li>KD 為 (9,3,3)、RSI 為 Wilder 14 日、MACD 為 (12,26,9)、布林為 (20, 2 倍標準差)。</li>
 <li>法人連買／連賣只計三大法人合計；資料自 2026-07-27 起。</li>
+<li>外資台指期以「淨空單」表示（＝空單未平倉 − 多單未平倉），曲線上升代表淨空單增加。近 60 日百分位 ≥ 80% 為「偏空」、≤ 20% 為「偏多」、其餘「中性」；≥ 90% 另標「極端」。</li>
 <li>本看板為個人研究工具，非買賣建議。</li></ul></div>
 </section>
 <footer>盤後技術看板｜資料：證交所、櫃買中心、期交所公開資料｜個人研究工具，非買賣建議</footer>
