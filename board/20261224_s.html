@@ -1,0 +1,210 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta property="og:type" content="article"><meta property="og:title" content="早盤看板｜2026-12-24（週四）"><meta property="og:description" content="昨天加權大跌 1,396 點、收 37,271，但外資買超 104 億，賣壓來自投信；昨晚費半反彈 1.75%、輝達漲 4.36%，台指期夜盤漲 798 點到 38,162。李永年"><title>早盤看板｜2026-12-24（週四）</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+ --bg:#0c0a07; --panel:#241c11; --panel2:#2b2216; --raise:#352a19;
+ --line:#45381f; --line2:#5b4a2a;
+ --ink:#f6efe1; --body:#d8cdb8; --sub:#a4957c; --dim:#80735e;
+ --gold:#e8c469; --gold-2:#f3dd9e; --gold-d:#a8832c; --gold-s:rgba(232,196,105,.32);
+ --up:#ff5a4e; --dn:#27c08a;
+ --serif:"Noto Serif TC","Songti TC","Noto Serif CJK TC",Georgia,serif;
+ --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif;
+ --num:"SF Mono",ui-monospace,"Roboto Mono",Menlo,Consolas,monospace;
+}
+body{font-family:var(--sans);color:var(--body);line-height:1.7;
+ -webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;
+ background:
+  radial-gradient(1200px 620px at 84% 6%, rgba(232,196,105,.10), transparent 62%),
+  radial-gradient(1000px 560px at 8% 44%, rgba(232,196,105,.065), transparent 60%),
+  radial-gradient(1100px 600px at 92% 82%, rgba(232,196,105,.075), transparent 62%),
+  linear-gradient(180deg,#0c0a07 0%,#15110a 42%,#181309 72%,#120e08 100%);
+ background-attachment:fixed}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px 90px}
+a{color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold-s)}
+.up{color:var(--up);font-weight:700}.dn{color:var(--dn);font-weight:700}
+.sub{color:var(--sub);font-size:.88em}
+.mk{font-size:.66rem;font-weight:700;padding:2px 8px;border-radius:3px;white-space:nowrap;
+ letter-spacing:.08em;vertical-align:1px}
+.mk.g{background:rgba(24,192,138,.14);color:#2fd69e;border:1px solid rgba(24,192,138,.4)}
+.mk.y{background:rgba(212,178,74,.12);color:var(--gold);border:1px solid var(--gold-s)}
+
+/* ── 刊頭 ── */
+header{position:relative;overflow:hidden;padding:40px 0 30px;margin-bottom:20px;
+ background:#070604;border-bottom:2px solid transparent;
+ border-image:linear-gradient(90deg,#8a6420,#f3dd9e 42%,#e8c469 60%,#8a6420) 1}
+header::before{content:"";position:absolute;inset:0;pointer-events:none;
+ background:
+  radial-gradient(760px 300px at 76% 112%, rgba(232,196,105,.3), transparent 66%),
+  radial-gradient(520px 230px at 96% -12%, rgba(243,221,158,.2), transparent 64%),
+  linear-gradient(104deg, transparent 44%, rgba(232,196,105,.09) 56%, transparent 68%)}
+header::after{content:"";position:absolute;right:-180px;top:-230px;width:620px;height:620px;
+ border-radius:50%;pointer-events:none;
+ border:1px solid rgba(232,196,105,.34);
+ box-shadow:0 0 0 26px rgba(232,196,105,.05),0 0 0 54px rgba(232,196,105,.035),
+            inset 0 0 90px rgba(232,196,105,.08)}
+header .wrap{padding-bottom:0;position:relative;z-index:1}
+.eyebrow{font-size:.71rem;letter-spacing:.36em;color:var(--gold-2);font-weight:700;margin-bottom:11px}
+.eyebrow i{font-style:normal;opacity:.5;margin:0 8px}
+h1{font-family:var(--serif);font-size:2.2rem;font-weight:900;line-height:1.24;letter-spacing:.01em;
+ background:linear-gradient(96deg,#fff6e2 6%,#f3dd9e 34%,#e8c469 58%,#c9a24a 86%);
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+ text-shadow:0 1px 24px rgba(232,196,105,.16)}
+.meta{font-size:.83rem;color:#b9a888;margin-top:9px;font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:13px}
+.chip{font-size:.73rem;padding:3px 11px;border:1px solid var(--line2);color:var(--body);
+ background:var(--panel);text-decoration:none;border-radius:3px}
+.chip.off{color:#5a6b78;border-color:#1d2935;text-decoration:line-through}
+
+.q{position:sticky;top:0;z-index:9;padding:12px 0;
+ background:linear-gradient(180deg,#120e08 72%,rgba(18,14,8,0))}
+.q input{width:100%;font:inherit;font-size:.93rem;padding:12px 16px;color:var(--ink);
+ border:1px solid var(--line2);border-radius:4px;background:var(--panel)}
+.q input::placeholder{color:#60717e}
+.q input:focus{outline:none;border-color:var(--gold-d)}
+
+/* ── KPI：數字撐場 ── */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:1px;margin-bottom:18px;
+ background:var(--line);border:1px solid var(--line2)}
+.kpi{padding:14px 16px;border-top:2px solid rgba(232,196,105,.3);
+ background:linear-gradient(165deg,rgba(232,196,105,.08),transparent 58%),var(--panel)}
+.kpi .n{font-size:.72rem;color:var(--sub);letter-spacing:.1em;font-weight:600}
+.kpi .v{font-family:var(--num);font-size:1.62rem;font-weight:700;color:#fffaf0;
+ font-variant-numeric:tabular-nums;letter-spacing:-.5px;margin:3px 0 1px;line-height:1.15}
+.kpi .d{font-family:var(--num);font-size:.84rem;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+section{border:1px solid var(--line);margin-bottom:12px;border-radius:4px;
+ background:linear-gradient(158deg,rgba(232,196,105,.075),rgba(232,196,105,.015) 46%,transparent 72%),var(--panel)}
+.sh{display:flex;align-items:center;gap:11px;padding:15px 18px;cursor:pointer;user-select:none;
+ font-family:var(--serif);font-weight:700;font-size:1.08rem;color:#fbf4e4;letter-spacing:.03em;
+ border-left:3px solid transparent}
+section.open>.sh{border-left-color:var(--gold);
+ background:linear-gradient(90deg,rgba(232,196,105,.09),transparent 52%)}
+.sh:hover{background:var(--panel2)}
+.sh .ar{color:var(--gold);font-size:.85rem;transition:transform .18s}
+section.open>.sh .ar{transform:rotate(90deg)}
+.sh .tw{margin-left:auto;color:var(--sub);font-weight:400;font-size:.78rem;font-family:var(--num);
+ letter-spacing:.04em}
+.sb{display:none;padding:6px 18px 20px;border-top:1px solid var(--line)}
+section.open>.sb{display:block}
+
+h4{font-size:.78rem;color:var(--gold);margin:20px 0 9px;letter-spacing:.2em;font-weight:700;
+ display:flex;align-items:center;gap:10px}
+h4::after{content:"";flex:1;height:1px;background:var(--line2)}
+p{margin:9px 0}
+p.lead{font-size:1.04rem;line-height:1.9;color:var(--ink);background:var(--panel2);
+ border-left:3px solid var(--gold);padding:15px 18px;margin:12px 0}
+ul,ol{margin:9px 0 9px 22px}li{margin:6px 0}
+blockquote{color:var(--sub);font-size:.86rem;border-left:2px solid var(--line2);padding-left:12px;margin:9px 0}
+hr{border:0;height:1px;background:var(--line);margin:16px 0}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:11px 0;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:.85rem;min-width:430px}
+th,td{border-bottom:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:#2f2516;color:var(--gold-2);font-size:.71rem;white-space:nowrap;letter-spacing:.14em;font-weight:700}
+td{font-variant-numeric:tabular-nums;color:var(--body)}
+tr:last-child td{border-bottom:0}
+
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:12px 0}
+.three .c{background:var(--panel2);border:1px solid var(--line);border-top:2px solid var(--gold-d);
+ padding:14px 16px;font-size:.92rem;color:var(--body)}
+.three .c b{color:#fbf4e4}
+
+/* ── 價位階梯 ── */
+.lad{margin:12px 0;border:1px solid var(--line)}
+.lad .cap{font-size:.72rem;color:var(--gold-2);letter-spacing:.18em;font-weight:700;
+ padding:9px 12px;background:#2f2516;border-bottom:1px solid var(--line)}
+.lad .r{display:grid;grid-template-columns:96px 78px 1fr;gap:12px;align-items:baseline;
+ padding:9px 12px;border-bottom:1px solid var(--line);font-size:.88rem}
+.lad .r:last-child{border-bottom:0}
+.lad .v{text-align:right;font-family:var(--num);font-weight:700;font-size:1.12rem;color:#fff;
+ font-variant-numeric:tabular-nums}
+.lad .gap{text-align:right;font-family:var(--num);font-size:.8rem;font-variant-numeric:tabular-nums}
+.lad .lb{color:var(--sub);font-size:.85rem}
+.lad .r.now{background:var(--raise);box-shadow:inset 3px 0 0 var(--gold)}
+.lad .r.now .v{color:var(--gold)}
+.lad .r.now .lb{color:var(--ink)}
+@media(max-width:560px){.lad .r{grid-template-columns:82px 64px 1fr;gap:9px}}
+
+/* ── 族群卡 ── */
+.gw{display:grid;grid-template-columns:repeat(auto-fit,minmax(278px,1fr));gap:12px;margin:12px 0}
+.g{border:1px solid var(--line);padding:14px 16px;
+ background:linear-gradient(160deg,rgba(232,196,105,.055),transparent 58%),var(--panel2)}
+.g.s{box-shadow:inset 3px 0 0 var(--up)}.g.w{box-shadow:inset 3px 0 0 var(--dn)}
+.g .t{font-family:var(--serif);font-weight:700;font-size:1.04rem;color:#fbf4e4}
+.g .st{font-size:.88rem;color:var(--gold);margin:5px 0;letter-spacing:.02em}
+.g .m{font-size:.86rem;color:var(--ink)}
+.g .y{font-size:.84rem;color:var(--sub);margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+
+/* ── 分析師 ── */
+.fil{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.fil button{font:inherit;font-size:.8rem;padding:6px 15px;cursor:pointer;border-radius:3px;
+ border:1px solid var(--line2);background:var(--panel2);color:var(--body);letter-spacing:.04em}
+.fil button.on{background:linear-gradient(135deg,#f3dd9e,#e8c469 55%,#c9a24a);color:#120f0a;border-color:var(--gold);font-weight:700}
+.an{border:1px solid var(--line);padding:13px 15px;margin:9px 0;
+ background:linear-gradient(160deg,rgba(232,196,105,.05),transparent 56%),var(--panel2)}
+.an .h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.an .nm{font-family:var(--serif);font-weight:700;font-size:1.06rem;color:#fbf4e4}
+.an .sw{font-size:.74rem;color:var(--dim);letter-spacing:.08em}
+.an .tag{font-size:.71rem;padding:2px 10px;border-radius:3px;font-weight:700;letter-spacing:.08em}
+.tag.偏多{background:rgba(255,82,71,.14);color:var(--up);border:1px solid rgba(255,82,71,.42)}
+.tag.偏空{background:rgba(24,192,138,.14);color:var(--dn);border:1px solid rgba(24,192,138,.42)}
+.tag.盤{background:rgba(212,178,74,.1);color:var(--gold);border:1px solid var(--gold-s)}
+.an .v{font-size:.9rem;margin-top:6px;color:var(--ink)}
+.an .p{font-size:.86rem;color:var(--sub);margin-top:7px;border-top:1px solid var(--line);padding-top:7px}
+.an .p b{color:var(--gold);font-weight:700;letter-spacing:.1em;font-size:.76rem}
+
+/* ── 圖表 ── */
+figure{margin:14px 0;border:1px solid var(--line);padding:14px 10px 10px;
+ background:linear-gradient(162deg,rgba(232,196,105,.06),transparent 55%),var(--panel2)}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:.77rem;color:var(--dim);margin-top:10px;text-align:center;padding:0 8px;line-height:1.7}
+.ch-t{fill:#b6a68b;font-size:12px;font-family:-apple-system,"PingFang TC",sans-serif}
+.ch-n{font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;
+ font-family:"SF Mono",ui-monospace,Menlo,Consolas,monospace}
+.bub{cursor:pointer;transition:opacity .15s}
+.bub:hover{opacity:.75}
+
+mark{background:var(--gold);color:#120f0a;padding:0 3px;font-weight:700}
+.hide{display:none!important}
+footer{color:var(--dim);font-size:.78rem;text-align:center;margin-top:28px;line-height:1.9;
+ border-top:1px solid var(--line);padding-top:16px}
+.detail section{background:linear-gradient(158deg,rgba(232,196,105,.05),transparent 60%),var(--panel2)}
+@media(max-width:560px){h1{font-size:1.44rem}.kpi .v{font-size:1.38rem}.sh{font-size:1rem}
+ .kpis{grid-template-columns:repeat(2,1fr)}}
+</style></head><body><header><div class="wrap"><div class="eyebrow">TechNews<i>◆</i>投資情報<i>◆</i>早盤看板</div><h1>早盤看板｜2026-12-24（週四）</h1><div class="meta">開盤日 12/24（四，本週最後一個交易日，12/25 休市）｜資料日 12/23（三）節目｜產出 12/24 開盤前（台北）｜來源：《錢線百分百》、《非凡股市現場》、《李永年》、《凱基股股漲》、《財經一路發》、《游庭皓的財經皓角》（12/23 早）；12/24 早上的《財經皓角》產出時尚未上傳</div><div class="chips"><span class="chip">錢線百分百</span><span class="chip">非凡股市現場</span><span class="chip">李永年</span><span class="chip">凱基股股漲</span><span class="chip">財經一路發</span><span class="chip">游庭皓的財經皓角</span><span class="chip">財經皓角</span><a class="chip" href="20261223_s.html">‹ 前一天</a></div></div></header><div class="wrap"><div class="q"><input id="q" placeholder="搜尋個股、族群或分析師，例如：台積電、記憶體、許博傑"></div><div class="kpis"><div class="kpi"><div class="n">台指期夜盤（近月）</div><div class="v">38,162</div><div class="d"><span class="up">▲798</span>　＋2.14%</div></div><div class="kpi"><div class="n">費城半導體</div><div class="v">9,831.26</div><div class="d"><span class="up">▲168.63</span>　＋1.75%</div></div><div class="kpi"><div class="n">台積電 ADR</div><div class="v">349.85</div><div class="d"><span class="up">▲2.76</span>　＋0.80%</div></div><div class="kpi"><div class="n">那斯達克</div><div class="v">25,028.96</div><div class="d"><span class="up">▲282.98</span>　＋1.14%</div></div><div class="kpi"><div class="n">S&amp;P 500</div><div class="v">7,378.44</div><div class="d"><span class="up">▲60.37</span>　＋0.82%</div></div><div class="kpi"><div class="n">道瓊工業</div><div class="v">50,106.46</div><div class="d"><span class="up">▲325.23</span>　＋0.65%</div></div></div><section class="open"><div class="sh"><span class="ar">›</span><span>開盤前重點</span></div><div class="sb"><p class="lead">昨天加權大跌 1,396 點、收 37,271，但外資買超 104 億，賣壓來自投信；昨晚費半反彈 1.75%、輝達漲 4.36%，台指期夜盤漲 798 點到 38,162。李永年說的「美股沒收長黑，今天收紅機會大」前提已成立，但他也說反彈可能只有一兩天。</p><h4>今天最該盯的三件事</h4><div class="three"><div class="c"><b>反彈站不站得回 10 日線</b>：10 日線約 37,786、5 日線約 38,433（官方推估）。夜盤 38,162 落在兩條線中間；李蜀芳說反彈站不回均線就是弱勢。</div><div class="c"><b>量有沒有出來</b>：昨天成交 7,330 億。林聖傑說量縮只會盤整或盤跌，李蜀芳要等帶量的關鍵 K 棒。</div><div class="c"><b>投信還賣不賣</b>：昨天投信賣 95 億。白易弘、林聖傑、李蜀芳都認為跌勢來自 ETF 換股或贖回，投信賣壓縮小才算止血。</div></div></div></section><section class=""><div class="sh"><span class="ar">›</span><span>分析師看法與操作條件</span><span class=tw>12 位</span></div><div class="sb"><div class="fil"><button class="on" data-s="">全部 12</button></div><div class="an" data-s=""><div class="h"><span class="nm">李永年</span><span class="sw">獅公傳奇</span></div><div class="v"><b>偏多</b>，非理性殺盤、修正過頭；但反彈可能只有一兩天，1 月可能再拉回。</div><div class="p"><b>操作</b>　持股最多五成，反 1 一到兩成，現金三成。</div></div><div class="an" data-s=""><div class="h"><span class="nm">白易弘</span><span class="sw">非凡</span></div><div class="v"><b>偏多</b>，跟外資買的金控做到明年上半年相對安全；網通優於資安軟體。</div></div><div class="an" data-s=""><div class="h"><span class="nm">黃紫東</span><span class="sw">錢線</span></div><div class="v"><b>偏多</b>，不談指數，找集團作帳與董監改選題材。</div></div><div class="an" data-s=""><div class="h"><span class="nm">游庭皓</span><span class="sw">非凡、財經皓角</span></div><div class="v"><b>盤</b>，月線連四黑機率不高，以盤代跌最健康；要離場等反彈。</div><div class="p"><b>操作</b>　資金不要在每次大跌打光，按總跌幅分批。</div></div><div class="an" data-s=""><div class="h"><span class="nm">林聖傑</span><span class="sw">非凡</span></div><div class="v"><b>盤</b>，三角收斂尾端、量不足；老 AI 觀望。</div><div class="p"><b>操作</b>　老 AI 先觀望，等費半站上季線。</div></div><div class="an" data-s=""><div class="h"><span class="nm">李蜀芳</span><span class="sw">錢線</span></div><div class="v"><b>盤</b>，多重底可能性升高，但短線先退。</div><div class="p"><b>操作</b>　題材股站 5 日線才買、破 10 日線走；換股要同質換同質、只留龍頭。</div></div><div class="an" data-s=""><div class="h"><span class="nm">李其展</span><span class="sw">錢線</span></div><div class="v"><b>盤</b>，台幣 33～33.3 守得住，外資可能回補。</div></div><div class="an" data-s=""><div class="h"><span class="nm">林宏達</span><span class="sw">財經一路發</span></div><div class="v"><b>盤</b>，對台積電 1 月法說中性看待。</div></div><div class="an" data-s=""><div class="h"><span class="nm">段昌文</span><span class="sw">財經一路發</span></div><div class="v"><b>盤</b>，短期躲過一劫，之後管制可能更嚴。</div></div><div class="an" data-s=""><div class="h"><span class="nm">陳杰瑞</span><span class="sw">凱基</span></div><div class="v"><b>偏空</b>，10/6 以來下降趨勢未扭轉；個股做網通。</div><div class="p"><b>操作</b>　網通不破 5 日線或前一根 K 棒低點就續多。</div></div><div class="an" data-s=""><div class="h"><span class="nm">蘇祐陞</span><span class="sw">財經一路發</span></div><div class="v"><b>偏空</b>，季線下彎，反彈到 4 萬附近會折返。</div><div class="p"><b>操作</b>　資安股破 5 日線就出場。</div></div><div class="an" data-s=""><div class="h"><span class="nm">阮慕驊</span><span class="sw">財經一路發</span></div><div class="v"><b>偏空</b>，看 37,000 守不守，下檔 35,000。</div></div></div></section><section class=""><div class="sh"><span class="ar">›</span><span>隔夜盤勢</span></div><div class="sb"><div class="tw"><table><thead><tr><th>項目</th><th>收盤／價格</th><th>漲跌</th><th>漲跌幅</th><th>來源與時間</th><th>信心</th></tr></thead><tbody><tr><td>台指期夜盤（近月）</td><td>38,162</td><td><span class="up">▲798</span></td><td>＋2.14%</td><td>Yahoo 奇摩股市（12/24 04:59 收盤）</td><td><span class="mk y" title="單一來源">單源</span></td></tr><tr><td>道瓊工業</td><td>50,106.46</td><td><span class="up">▲325.23</span></td><td>＋0.65%</td><td>Yahoo 奇摩股市（12/24 收盤）</td><td><span class="mk y" title="單一來源">單源</span></td></tr><tr><td>S&amp;P 500</td><td>7,378.44</td><td><span class="up">▲60.37</span></td><td>＋0.82%</td><td>Yahoo 奇摩股市（12/24 收盤）</td><td><span class="mk y" title="單一來源">單源</span></td></tr><tr><td>那斯達克</td><td>25,028.96</td><td><span class="up">▲282.98</span></td><td>＋1.14%</td><td>Yahoo 奇摩股市（12/24 收盤）</td><td><span class="mk y" title="單一來源">單源</span></td></tr><tr><td>費城半導體</td><td>9,831.26</td><td><span class="up">▲168.63</span></td><td>＋1.75%</td><td>Yahoo 奇摩股市（12/24 收盤）</td><td><span class="mk y" title="單一來源">單源</span></td></tr><tr><td>台積電 ADR</td><td>349.85</td><td><span class="up">▲2.76</span></td><td>＋0.80%</td><td>Yahoo 奇摩股市（12/24 收盤）</td><td><span class="mk y" title="單一來源">單源</span></td></tr><tr><td>布蘭特原油</td><td>88.30</td><td><span class="dn">▼3.04</span></td><td>−3.33%</td><td>Yahoo 奇摩股市（12/24 早上，盤中）</td><td><span class="mk y" title="單一來源">單源</span></td></tr></tbody></table></div><ul><li><b>ADR 換算（推估）</b>：349.85 × 33.049 ÷ 5 ＝ 約 2,312 元，比台積電昨收 2,065 元高約 12.0%。</li><li><b>補充</b>：輝達 140.81 美元、＋4.36%；VIX 15.68、−9.63%；美國 10 年債 5.03%，仍在 5% 之上（Yahoo 奇摩股市）。</li></ul><p><b>美股盤後解析（新聞報導，中央社 12/24）</b></p><ul><li>輝達帶動晶片股走揚，美股收紅、費半漲逾 1.7%。</li><li>川普暗示短期不再打擊伊朗，油價下跌。</li><li>美國第三季 GDP 成長率維持 4.3%，為三年最快。</li><li>紐時報導 SpaceX 明年預計採購 2,500 億美元輝達晶片。</li><li>美國對中管制恐衝擊設備商營收，設備股仍有壓力。</li></ul><p><b>對照前一日節目的條件</b></p><ul><li>李永年：除非美股收長黑，今天收紅機會大 → 四大指數全數收紅，前提成立。</li><li>林聖傑：費半要站上季線 10,524 才算轉強 → 收 9,831，還差約 7.0%（推估），未達成。</li><li>李其展：費半在 10,000～10,500 受壓、不破底 → 仍在壓力區下方。</li><li>游庭皓：美國 10 年債要守在 5% 以下 → 目前 5.03%，未守住。</li></ul></div></section><section class=""><div class="sh"><span class="ar">›</span><span>開盤後觀察</span></div><div class="sb"><p>產出時尚未開盤，暫無開盤後資料。</p></div></section><section class=""><div class="sh"><span class="ar">›</span><span>盤勢綜合分析</span></div><div class="sb"><p class="lead"><b>前一交易日重點</b>　現貨外資買、投信賣，期貨外資空單連兩天縮小、共減 8,885 口（官方推估）；選擇權未平倉 P/C 比由 61.35 降到 45.46（期交所）。</p><p><b>共識</b></p><ol><li>這波是內資賣、不是外資逃：李蜀芳、林聖傑、白易弘、李永年。</li><li>外資買超還不能當成轉多：李蜀芳說沒態度，林聖傑說不真心（台積電仍是賣超第一），李永年要看到連三天買超、合計千億以上。</li><li>網通是最多人看好的族群：陳杰瑞、白易弘、黃紫東。</li><li>資安可以做，但沿 5 日線操作：李蜀芳、白易弘、蘇祐陞。</li><li>1 月中之前雜訊多：蘇祐陞、陳杰瑞、段昌文、李永年。</li></ol><p><b>分歧（各家看法）</b></p><ul><li>李永年（獅公傳奇）：<b>偏多</b>，非理性殺盤、修正過頭；但反彈可能只有一兩天，1 月可能再拉回。</li><li>白易弘（非凡）：<b>偏多</b>，跟外資買的金控做到明年上半年相對安全；網通優於資安軟體。</li><li>黃紫東（錢線）：<b>偏多</b>，不談指數，找集團作帳與董監改選題材。</li><li>游庭皓（非凡、財經皓角）：<b>盤</b>，月線連四黑機率不高，以盤代跌最健康；要離場等反彈。</li><li>林聖傑（非凡）：<b>盤</b>，三角收斂尾端、量不足；老 AI 觀望。</li><li>李蜀芳（錢線）：<b>盤</b>，多重底可能性升高，但短線先退。</li><li>李其展（錢線）：<b>盤</b>，台幣 33～33.3 守得住，外資可能回補。</li><li>林宏達（財經一路發）：<b>盤</b>，對台積電 1 月法說中性看待。</li><li>段昌文（財經一路發）：<b>盤</b>，短期躲過一劫，之後管制可能更嚴。</li><li>陳杰瑞（凱基）：<b>偏空</b>，10/6 以來下降趨勢未扭轉；個股做網通。</li><li>蘇祐陞（財經一路發）：<b>偏空</b>，季線下彎，反彈到 4 萬附近會折返。</li><li>阮慕驊（財經一路發）：<b>偏空</b>，看 37,000 守不守，下檔 35,000。</li></ul><p><b>同一論據、相反結論</b></p><ul><li>「外資買 104 億」：李永年當成看多理由；李蜀芳、林聖傑認為買盤不可靠。</li><li>「月線連三黑」：游庭皓認為不容易連四黑；林聖傑認為需要更多時間整理。</li></ul></div></section><section class=""><div class="sh"><span class="ar">›</span><span>操盤策略</span></div><div class="sb"><p><b>今日關鍵價位</b></p><div class="tw"><table><thead><tr><th>價位</th><th>意義</th><th>誰說的</th></tr></thead><tbody><tr><td>43,000</td><td>頸線，要帶量才算突破</td><td>李蜀芳</td></tr><tr><td>42,811</td><td>季線，已下彎</td><td>蘇祐陞（位置為官方推估）</td></tr><tr><td>40,000</td><td>下降壓力，反彈易折返</td><td>蘇祐陞</td></tr><tr><td>38,433</td><td>5 日線，連兩天失守</td><td>李蜀芳（位置為官方推估）</td></tr><tr><td>38,162</td><td>台指期夜盤收盤</td><td>Yahoo 奇摩股市</td></tr><tr><td>37,786</td><td>10 日線</td><td>官方推估</td></tr><tr><td>37,271</td><td>昨收</td><td>官方</td></tr><tr><td>37,000</td><td>第一道防線</td><td>阮慕驊</td></tr><tr><td>35,442</td><td>前波低點，多重底參考</td><td>李蜀芳</td></tr><tr><td>35,000</td><td>下檔</td><td>阮慕驊</td></tr></tbody></table></div><p><b>各分析師的進出條件</b></p><ul><li>李永年：持股最多五成，反 1 一到兩成，現金三成。</li><li>李蜀芳：題材股站 5 日線才買、破 10 日線走；換股要同質換同質、只留龍頭。</li><li>蘇祐陞：資安股破 5 日線就出場。</li><li>陳杰瑞：網通不破 5 日線或前一根 K 棒低點就續多。</li><li>游庭皓：資金不要在每次大跌打光，按總跌幅分批。</li><li>林聖傑：老 AI 先觀望，等費半站上季線。</li></ul><p><b>多位來賓提醒避開</b></p><ul><li>有中國客戶的設備與廠務股：陳杰瑞、段昌文（設備商中國占比高）。</li><li>載板、銅箔基板、散熱等老 AI：林聖傑；當天官方收盤也以這幾族最弱。</li></ul><p><b>今日與本週事件</b></p><ul><li>12/24：全漢、元創精密等 50 家法說，系微除權（官方行事曆）；本週最後交易日。</li><li>12/25：台股休市。</li><li>12/28：華新科、惠特等 10 家法說（官方行事曆）。</li><li>12/29：國安基金增額最快三讀（錢線）；環球晶除息（官方行事曆）。</li><li>1/2：美國晶片法案簽署期限（蘇祐陞、段昌文）。1/3：美國新國會。</li><li>1/10：中美關稅與稀土休戰到期（蘇祐陞）。1/14：台積電法說（陳杰瑞）。</li></ul></div></section><section class=""><div class="sh"><span class="ar">›</span><span>選股重點（依產業趨勢）</span></div><div class="sb"><p><b>1. 網通設備</b></p><ul><li><b>趨勢</b>：上傳流量成長帶動換機（陳杰瑞）。</li><li><b>邏輯</b>：業界估 2031 年上行流量為 2025 年的 2～5 倍（陳杰瑞）；硬體製造會比資安軟體走得遠（白易弘）。</li><li><b>點名個股</b>：中磊、智易、正文（陳杰瑞）；合勤控、瑞昱（白易弘）。官方 11 月營收年增：中磊 ＋55.0%、合勤控 ＋78.5%、智易 ＋8.7%。</li><li><b>風險</b>：連續急漲，智易可能被列處置；中磊跌破爆量日低點就該走（李蜀芳）。</li></ul><p><b>2. 資安</b></p><ul><li><b>趨勢</b>：大盤重挫時仍整族漲停。</li><li><b>邏輯</b>：林聖傑列為可操作主軸；東捷資訊能否過高，用來判斷有沒有第二春。</li><li><b>點名個股</b>：中華資安、安碁資訊、普鴻（蘇祐陞、李蜀芳）。官方 11 月營收年增：中華資安 ＋30.0%、安碁資訊 ＋25.8%。</li><li><b>風險</b>：漲多，跌破 5 日線就出場（蘇祐陞、白易弘）。</li></ul><p><b>3. 金控</b></p><ul><li><b>趨勢</b>：外資連續買超（白易弘）。</li><li><b>邏輯</b>：高息 ETF 換股賣出、外資承接；若美國 1 月中升息、台灣沒跟，利差有利銀行股。</li><li><b>點名個股</b>：中信金、華南金、兆豐金、永豐金、台新新光金（白易弘）；兆豐金可用存股角度看（李蜀芳）。</li><li><b>風險</b>：美國金融股跌深（李蜀芳）。</li></ul><p><b>4. 集團作帳與董監改選</b></p><ul><li><b>趨勢</b>：年底到明年第一季的季節性題材（黃紫東）。</li><li><b>邏輯</b>：近月漲逾一成的集團可續留意；董監持股偏低、ROE 高者較易有題材。</li><li><b>點名個股</b>：神達、神基、友訊、新唐、信邦、大學光、義隆、力旺（黃紫東）。</li><li><b>風險</b>：力旺本益比 126 倍（黃紫東）；其餘節目未提及。</li></ul><p><b>5. 生技</b></p><ul><li><b>趨勢</b>：藥品給付與醫療大會題材（蘇祐陞）。</li><li><b>邏輯</b>：1/1 美國醫保給付、1 月中 JPM 醫療大會。</li><li><b>點名個股</b>：藥華藥、浩鼎（蘇祐陞）。官方 11 月營收：藥華藥年增 102.0%。</li><li><b>風險</b>：李蜀芳認為藥華藥週乖離大，要等回測；生技大漲也可能代表市場轉向投機。</li></ul><p><b>6. 低軌衛星</b></p><ul><li><b>趨勢</b>：衛星通訊市場年複合成長近五成（林聖傑）。</li><li><b>邏輯</b>：昇達科上半年衛星營收占 77%、萊德光電-KY 占 57%（林聖傑）。</li><li><b>點名個股</b>：昇達科、萊德光電-KY、啟碁、穩懋（林聖傑）。</li><li><b>風險</b>：昨天昇達科 −5.86%、穩懋跌停；萊德光電-KY 跌破 10 日線轉弱（李蜀芳）。</li></ul></div></section><section class=""><div class="sh"><span class="ar">›</span><span>今天要看的條件</span></div><div class="sb"><ul><li>李永年｜美股沒收長黑，今天收紅機會大｜前提已成立，看收盤紅黑與量。</li><li>鍾國忠｜昨天、今天連跌兩天則氣勢轉弱｜昨天已跌，今天收黑就成立。</li><li>謝晨彥｜本週站不回年線｜年線約 40,476（官方推估），差約 3,205 點。</li><li>李蜀芳｜週 KD 金叉以今天收盤確認｜本週由 39,521 跌到 37,271，難度升高。</li><li>楊惠宇｜本週落在 34,847～40,000 區間｜看今天收盤是否仍在區間內。</li><li>賴建承｜富喬今天前站回 5 日線｜昨收 88.6 元，5 日線約 98.2 元，機會低。</li><li>馬明河｜守住南電 435.5、台燿 498、景碩 350.5、臻鼎-KY 244 元｜昨收 445、509、354.5、260.5，前三檔只剩約 1%～2% 空間。</li></ul><hr><blockquote>整理自公開財經節目與公開資料，內容為節目主持人或來賓的個人觀點，僅供參考，不構成投資建議或個股推薦；投資請自行判斷。數字以節目說法為主，可能有口誤或字幕誤差，請以證交所、櫃買中心等官方資料為準。</blockquote></div></section><footer>整理自公開財經節目與公開資料，內容為節目主持人或來賓的個人觀點，僅供參考，不構成投資建議或個股推薦；投資請自行判斷。<br>標記：🟢 兩個以上來源一致或官方｜🟡 單一來源｜（推估）依數字算術推得</footer></div><script>
+var $=function(s,r){return (r||document).querySelector(s)},
+    $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+$$('.sh').forEach(function(h){h.onclick=function(){h.parentNode.classList.toggle('open')}});
+$$('.fil').forEach(function(f){
+  f.onclick=function(e){
+    if(e.target.tagName!=='BUTTON')return;
+    $$('button',f).forEach(function(b){b.classList.toggle('on',b===e.target)});
+    var v=e.target.getAttribute('data-s');
+    $$('.an',f.parentNode).forEach(function(a){
+      a.classList.toggle('hide', !(!v||a.getAttribute('data-s')===v));
+    });
+  };
+});
+var qi=$('#q');
+if(qi){
+  qi.oninput=function(){
+    var v=qi.value.trim();
+    $$('mark').forEach(function(m){var p=m.parentNode;p.replaceChild(document.createTextNode(m.textContent),m);p.normalize()});
+    if(v.length<1)return;
+    var hit=0;
+    $$('section').forEach(function(sec){
+      var found=false;
+      var w=document.createTreeWalker(sec,NodeFilter.SHOW_TEXT,null,false),n,ns=[];
+      while(n=w.nextNode())if(n.nodeValue.indexOf(v)>=0&&n.parentNode.tagName!=='SCRIPT')ns.push(n);
+      ns.forEach(function(t){
+        var parts=t.nodeValue.split(v),frag=document.createDocumentFragment();
+        parts.forEach(function(p,i){
+          if(i){var mk=document.createElement('mark');mk.textContent=v;frag.appendChild(mk)}
+          frag.appendChild(document.createTextNode(p));
+        });
+        t.parentNode.replaceChild(frag,t);found=true;hit++;
+      });
+      if(found)sec.classList.add('open');
+    });
+  };
+}
+</script></body></html>
